@@ -1,0 +1,6 @@
+code;name;descr
+N;New;Newly created document
+D;Draft;Saved as draft
+P;Pending;Pending approval
+A;Approved;Fully approved
+R;Rejected;Rejected by approver

@@ -1,0 +1,350 @@
+#2026 05 07 06:56:16.614#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21471#
+[PollStageAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:55:36.560541] Added process: "web" (STDOUT, API)#
+#2026 05 07 06:56:16.614#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21471#
+[PollStageAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:55:36.567468] Created app with guid 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 (STDOUT, API)#
+#2026 05 07 06:56:16.614#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21471#
+[PollStageAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:55:36.650662] Updating process: "web" (STDOUT, API)#
+#2026 05 07 06:56:16.614#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21471#
+[PollStageAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:55:36.705779] Scaling process: "web" (STDOUT, API)#
+#2026 05 07 06:56:16.614#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21471#
+[PollStageAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:55:56.616905] Uploading app package for app with guid 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 (STDOUT, API)#
+#2026 05 07 06:56:16.614#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21471#
+[PollStageAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:55:56.806397] Updated app with guid 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 ({"environment_variables"=>"[PRIVATE DATA HIDDEN]"}) (STDOUT, API)#
+#2026 05 07 06:56:16.614#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21471#
+[PollStageAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:56:06.571361] Creating build for app with guid 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 (STDOUT, API)#
+#2026 05 07 06:56:16.614#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21471#
+[PollStageAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:56:06.943326] Downloading nodejs_buildpack... (STDOUT, STG)#
+#2026 05 07 06:56:16.614#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21471#
+[PollStageAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:56:06.994528] Downloaded nodejs_buildpack (STDOUT, STG)#
+#2026 05 07 06:56:16.614#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21471#
+[PollStageAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:56:06.994612] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 creating container for instance 56a509d4-e3b8-4d0b-9d56-0c8d2de2e5b4 (STDOUT, STG)#
+#2026 05 07 06:56:16.614#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21471#
+[PollStageAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:56:07.737470] Security group rules were updated (STDOUT, STG)#
+#2026 05 07 06:56:16.614#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21471#
+[PollStageAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:56:07.826713] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 successfully created container for instance 56a509d4-e3b8-4d0b-9d56-0c8d2de2e5b4 (STDOUT, STG)#
+#2026 05 07 06:56:16.614#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21471#
+[PollStageAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:56:09.122190] Downloading app package... (STDOUT, STG)#
+#2026 05 07 06:56:16.614#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21471#
+[PollStageAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:56:09.263729] Downloaded app package (125.4K) (STDOUT, STG)#
+#2026 05 07 06:56:16.614#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21471#
+[PollStageAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:56:09.392221] -----> Nodejs Buildpack version 1.8.44 (STDOUT, STG)#
+#2026 05 07 06:56:16.614#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21471#
+[PollStageAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:56:09.448320] -----> Bootstrapping python (STDOUT, STG)#
+#2026 05 07 06:56:16.614#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21471#
+[PollStageAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:56:09.448337] -----> Installing python 3.11.14 (STDOUT, STG)#
+#2026 05 07 06:56:16.614#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21471#
+[PollStageAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:56:09.448342] Copy [/tmp/buildpacks/978cee5ec9c58000/dependencies/b5e0345ae0ae1932e7d56fffaa49a487/python_3.11.14_linux_x64_cflinuxfs4_66f53248.tgz] (STDOUT, STG)#
+#2026 05 07 06:56:16.614#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21471#
+[PollStageAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:56:14.731207] -----> Installing binaries (STDOUT, STG)#
+#2026 05 07 06:56:16.614#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21471#
+[PollStageAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:56:14.731252] engines.node (package.json): unspecified (STDOUT, STG)#
+#2026 05 07 06:56:16.614#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21471#
+[PollStageAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:56:14.731257] engines.npm (package.json): unspecified (use default) (STDOUT, STG)#
+#2026 05 07 06:56:16.614#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21471#
+[PollStageAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:56:14.731263] [31;1m**WARNING**[0m Node version not specified in package.json or .nvmrc. See: http://docs.cloudfoundry.org/buildpacks/node/node-tips.html (STDOUT, STG)#
+#2026 05 07 06:56:16.614#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21471#
+[PollStageAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:56:14.731513] -----> Installing node 22.22.0 (STDOUT, STG)#
+#2026 05 07 06:56:16.614#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21471#
+[PollStageAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:56:14.731651] Copy [/tmp/buildpacks/978cee5ec9c58000/dependencies/65c50d3a8311e7796847437aebc5aebd/node_22.22.0_linux_x64_cflinuxfs4_a73ffe6d.tgz] (STDOUT, STG)#
+#2026 05 07 06:56:26.669#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21476#
+[PollStageAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:56:17.458346] Using default npm version: 10.9.4 (STDOUT, STG)#
+#2026 05 07 06:56:26.669#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21476#
+[PollStageAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:56:17.458578] -----> Installing yarn 1.22.22 (STDOUT, STG)#
+#2026 05 07 06:56:26.669#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21476#
+[PollStageAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:56:17.458678] Copy [/tmp/buildpacks/978cee5ec9c58000/dependencies/e3a39aedd1236924d69cc2d0637a8ed2/yarn_1.22.22_linux_noarch_any-stack_4911d0a6.tgz] (STDOUT, STG)#
+#2026 05 07 06:56:26.669#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21476#
+[PollStageAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:56:17.880699] Installed yarn 1.22.22 (STDOUT, STG)#
+#2026 05 07 06:56:26.669#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21476#
+[PollStageAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:56:17.880729] -----> Creating runtime environment (STDOUT, STG)#
+#2026 05 07 06:56:26.669#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21476#
+[PollStageAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:56:17.882502] [31;1m**WARNING**[0m No package.json found (STDOUT, STG)#
+#2026 05 07 06:56:26.669#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21476#
+[PollStageAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:56:17.882522] [34;1mPRO TIP:[0m It is recommended to vendor the application's Node.js dependencies (STDOUT, STG)#
+#2026 05 07 06:56:26.669#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21476#
+[PollStageAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:56:17.882563] Visit http://docs.cloudfoundry.org/buildpacks/node/index.html#vendoring (STDOUT, STG)#
+#2026 05 07 06:56:26.669#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21476#
+[PollStageAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:56:17.882698] NODE_ENV=production (STDOUT, STG)#
+#2026 05 07 06:56:26.669#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21476#
+[PollStageAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:56:17.882708] NODE_HOME=/tmp/contents915558034/deps/0/node (STDOUT, STG)#
+#2026 05 07 06:56:26.669#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21476#
+[PollStageAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:56:17.882717] NODE_MODULES_CACHE=true (STDOUT, STG)#
+#2026 05 07 06:56:26.669#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21476#
+[PollStageAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:56:17.883003] NODE_VERBOSE=false (STDOUT, STG)#
+#2026 05 07 06:56:26.669#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21476#
+[PollStageAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:56:17.883023] NPM_CONFIG_LOGLEVEL=error (STDOUT, STG)#
+#2026 05 07 06:56:26.669#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21476#
+[PollStageAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:56:17.883027] NPM_CONFIG_PRODUCTION=true (STDOUT, STG)#
+#2026 05 07 06:56:26.669#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21476#
+[PollStageAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:56:17.883029] -----> Building dependencies (STDOUT, STG)#
+#2026 05 07 06:56:26.669#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21476#
+[PollStageAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:56:17.883031] Skipping (no package.json) (STDOUT, STG)#
+#2026 05 07 06:56:26.669#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21476#
+[PollStageAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:56:18.699496] [31;1m**WARNING**[0m No package.json found (STDOUT, STG)#
+#2026 05 07 06:56:26.669#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21476#
+[PollStageAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:56:18.701048] [31;1m**WARNING**[0m This app may not specify any way to start a node process (STDOUT, STG)#
+#2026 05 07 06:56:26.669#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21476#
+[PollStageAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:56:18.701078] See: https://docs.cloudfoundry.org/buildpacks/node/node-tips.html#start (STDOUT, STG)#
+#2026 05 07 06:56:26.669#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21476#
+[PollStageAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:56:18.715377] Contrast Security no credentials found. Will not write environment files. (STDOUT, STG)#
+#2026 05 07 06:56:36.742#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21486#
+[PollStageAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:56:28.087934] Exit status 0 (STDOUT, STG)#
+#2026 05 07 06:56:36.742#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21486#
+[PollStageAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:56:28.087996] Uploading droplet, build artifacts cache... (STDOUT, STG)#
+#2026 05 07 06:56:36.742#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21486#
+[PollStageAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:56:28.088039] Uploading droplet... (STDOUT, STG)#
+#2026 05 07 06:56:36.742#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21486#
+[PollStageAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:56:28.088232] Uploading build artifacts cache... (STDOUT, STG)#
+#2026 05 07 06:56:36.742#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21486#
+[PollStageAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:56:28.110447] Uploaded build artifacts cache (217B) (STDOUT, STG)#
+#2026 05 07 06:56:36.742#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21486#
+[PollStageAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:56:28.837517] Creating droplet for app with guid 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 (STDOUT, API)#
+#2026 05 07 06:56:36.742#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21486#
+[PollStageAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:56:34.901005] Uploaded droplet (57M) (STDOUT, STG)#
+#2026 05 07 06:56:36.742#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21486#
+[PollStageAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:56:34.921596] Uploading complete (STDOUT, STG)#
+#2026 05 07 06:56:36.742#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21486#
+[PollStageAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:56:35.523325] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 stopping instance 56a509d4-e3b8-4d0b-9d56-0c8d2de2e5b4 (STDOUT, STG)#
+#2026 05 07 06:56:36.742#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21486#
+[PollStageAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:56:35.523365] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 destroying container for instance 56a509d4-e3b8-4d0b-9d56-0c8d2de2e5b4 (STDOUT, STG)#
+#2026 05 07 06:56:36.742#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21486#
+[PollStageAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:56:35.575640] Staging complete for build 56a509d4-e3b8-4d0b-9d56-0c8d2de2e5b4 (STDOUT, API)#
+#2026 05 07 06:56:46.884#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21495#
+[PollStartAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:56:36.822390] Updated app with guid 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 ({:droplet_guid=>"d085b89f-0667-4ca1-83ac-ee94d2f8fa81"}) (STDOUT, API)#
+#2026 05 07 06:56:46.884#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21495#
+[PollStartAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:56:37.010418] Creating revision for app with guid 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 (STDOUT, API)#
+#2026 05 07 06:56:46.884#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21495#
+[PollStartAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:56:37.059272] Starting app with guid 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 (STDOUT, API)#
+#2026 05 07 06:56:46.884#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21495#
+[PollStartAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:56:37.318899] Cell 684caff8-89cd-492b-be01-b3d0835f1763 creating container for instance 7788087e-9956-4a23-5dbe-dfd9 (STDOUT, CELL)#
+#2026 05 07 06:56:46.884#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21495#
+[PollStartAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:56:38.148274] Security group rules were updated (STDOUT, CELL)#
+#2026 05 07 06:56:46.884#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21495#
+[PollStartAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:56:38.244707] Cell 684caff8-89cd-492b-be01-b3d0835f1763 successfully created container for instance 7788087e-9956-4a23-5dbe-dfd9 (STDOUT, CELL)#
+#2026 05 07 06:56:46.884#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21495#
+[PollStartAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:56:38.358799] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 successfully destroyed container for instance 56a509d4-e3b8-4d0b-9d56-0c8d2de2e5b4 (STDOUT, STG)#
+#2026 05 07 06:56:46.884#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21495#
+[PollStartAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:56:38.615947] Downloading droplet... (STDOUT, CELL)#
+#2026 05 07 06:56:46.884#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21495#
+[PollStartAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:56:42.120103] Downloaded droplet (57M) (STDOUT, CELL)#
+#2026 05 07 06:56:46.884#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21495#
+[PollStartAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:56:42.120225] Starting health monitoring of container (STDOUT, CELL)#
+#2026 05 07 06:56:46.884#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21495#
+[PollStartAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:56:42.255181] Invoking pre-start scripts. (STDOUT, APP/PROC/WEB)#
+#2026 05 07 06:56:46.884#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21495#
+[PollStartAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:56:42.469905] Invoking start command. (STDOUT, APP/PROC/WEB)#
+#2026 05 07 06:56:46.884#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21495#
+[PollStartAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:56:42.912780] npm error code ENOENT (STDERR, APP/PROC/WEB)#
+#2026 05 07 06:56:46.884#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21495#
+[PollStartAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:56:42.912857] npm error syscall open (STDERR, APP/PROC/WEB)#
+#2026 05 07 06:56:46.884#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21495#
+[PollStartAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:56:42.913025] npm error path /home/vcap/app/package.json (STDERR, APP/PROC/WEB)#
+#2026 05 07 06:56:46.884#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21495#
+[PollStartAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:56:42.913184] npm error errno -2 (STDERR, APP/PROC/WEB)#
+#2026 05 07 06:56:46.884#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21495#
+[PollStartAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:56:42.913235] npm error enoent Could not read package.json: Error: ENOENT: no such file or directory, open '/home/vcap/app/package.json' (STDERR, APP/PROC/WEB)#
+#2026 05 07 06:56:46.884#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21495#
+[PollStartAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:56:42.913298] npm error enoent This is related to npm not being able to find a file. (STDERR, APP/PROC/WEB)#
+#2026 05 07 06:56:46.884#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21495#
+[PollStartAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:56:42.913313] npm error enoent (STDERR, APP/PROC/WEB)#
+#2026 05 07 06:56:46.884#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21495#
+[PollStartAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:56:42.914471] npm error A complete log of this run can be found in: /home/vcap/app/.npm/_logs/2026-05-07T06_56_42_573Z-debug-0.log (STDERR, APP/PROC/WEB)#
+#2026 05 07 06:56:46.884#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21495#
+[PollStartAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:56:42.981711] Exit status 254 (STDOUT, APP/PROC/WEB)#
+#2026 05 07 06:56:56.924#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21505#
+[PollStartAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:56:49.721258] Cell 684caff8-89cd-492b-be01-b3d0835f1763 stopping instance 7788087e-9956-4a23-5dbe-dfd9 (STDOUT, CELL)#
+#2026 05 07 06:56:56.924#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21505#
+[PollStartAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:56:49.721289] Cell 684caff8-89cd-492b-be01-b3d0835f1763 destroying container for instance 7788087e-9956-4a23-5dbe-dfd9 (STDOUT, CELL)#
+#2026 05 07 06:56:56.924#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21505#
+[PollStartAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:56:49.727218] Process has crashed with type: "web" (STDOUT, API)#
+#2026 05 07 06:56:56.924#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21505#
+[PollStartAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:56:49.737089] App instance exited with guid 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 payload: {"instance"=>"7788087e-9956-4a23-5dbe-dfd9", "index"=>0, "cell_id"=>"684caff8-89cd-492b-be01-b3d0835f1763", "reason"=>"CRASHED", "exit_description"=>"APP/PROC/WEB: Exited with status 254", "crash_count"=>1, "crash_timestamp"=>1778137009704455758, "version"=>"89e4fe2a-93c5-4351-ac51-3b6f5fa61b30"} (STDOUT, API)#
+#2026 05 07 06:56:56.924#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21505#
+[PollStartAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:56:49.846469] Cell c839c7b1-088e-41af-b9b7-66256aacd457 creating container for instance 41fcbfd2-c3e6-44d0-75fd-0892 (STDOUT, CELL)#
+#2026 05 07 06:56:56.924#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21505#
+[PollStartAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:56:50.007552] Exit status 137 (STDOUT, PROXY)#
+#2026 05 07 06:56:56.924#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21505#
+[PollStartAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:56:50.631226] Security group rules were updated (STDOUT, CELL)#
+#2026 05 07 06:56:56.924#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21505#
+[PollStartAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:56:50.743860] Cell c839c7b1-088e-41af-b9b7-66256aacd457 successfully created container for instance 41fcbfd2-c3e6-44d0-75fd-0892 (STDOUT, CELL)#
+#2026 05 07 06:56:56.924#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21505#
+[PollStartAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:56:51.724591] Downloading droplet... (STDOUT, CELL)#
+#2026 05 07 06:56:56.924#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21505#
+[PollStartAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:56:52.073777] Cell 684caff8-89cd-492b-be01-b3d0835f1763 successfully destroyed container for instance 7788087e-9956-4a23-5dbe-dfd9 (STDOUT, CELL)#
+#2026 05 07 06:56:56.924#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21505#
+[PollStartAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:56:55.515107] Downloaded droplet (57M) (STDOUT, CELL)#
+#2026 05 07 06:56:56.924#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21505#
+[PollStartAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:56:55.515243] Starting health monitoring of container (STDOUT, CELL)#
+#2026 05 07 06:56:56.924#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21505#
+[PollStartAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:56:55.669316] Invoking pre-start scripts. (STDOUT, APP/PROC/WEB)#
+#2026 05 07 06:56:56.924#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21505#
+[PollStartAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:56:55.897405] Invoking start command. (STDOUT, APP/PROC/WEB)#
+#2026 05 07 06:56:56.924#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21505#
+[PollStartAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:56:56.398451] npm error code ENOENT (STDERR, APP/PROC/WEB)#
+#2026 05 07 06:56:56.924#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21505#
+[PollStartAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:56:56.398543] npm error syscall open (STDERR, APP/PROC/WEB)#
+#2026 05 07 06:56:56.924#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21505#
+[PollStartAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:56:56.398669] npm error path /home/vcap/app/package.json (STDERR, APP/PROC/WEB)#
+#2026 05 07 06:56:56.924#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21505#
+[PollStartAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:56:56.398807] npm error errno -2 (STDERR, APP/PROC/WEB)#
+#2026 05 07 06:56:56.924#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21505#
+[PollStartAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:56:56.398873] npm error enoent Could not read package.json: Error: ENOENT: no such file or directory, open '/home/vcap/app/package.json' (STDERR, APP/PROC/WEB)#
+#2026 05 07 06:56:56.924#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21505#
+[PollStartAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:56:56.398919] npm error enoent This is related to npm not being able to find a file. (STDERR, APP/PROC/WEB)#
+#2026 05 07 06:56:56.924#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21505#
+[PollStartAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:56:56.398931] npm error enoent (STDERR, APP/PROC/WEB)#
+#2026 05 07 06:56:56.924#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21505#
+[PollStartAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:56:56.399932] npm error A complete log of this run can be found in: /home/vcap/app/.npm/_logs/2026-05-07T06_56_55_995Z-debug-0.log (STDERR, APP/PROC/WEB)#
+#2026 05 07 06:56:56.924#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21505#
+[PollStartAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:56:56.470034] Exit status 254 (STDOUT, APP/PROC/WEB)#
+#2026 05 07 06:57:06.977#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-9452#
+[PollStartAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:57:02.816924] Cell c839c7b1-088e-41af-b9b7-66256aacd457 stopping instance 41fcbfd2-c3e6-44d0-75fd-0892 (STDOUT, CELL)#
+#2026 05 07 06:57:06.977#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-9452#
+[PollStartAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:57:02.816968] Cell c839c7b1-088e-41af-b9b7-66256aacd457 destroying container for instance 41fcbfd2-c3e6-44d0-75fd-0892 (STDOUT, CELL)#
+#2026 05 07 06:57:06.977#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-9452#
+[PollStartAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:57:02.821258] Process has crashed with type: "web" (STDOUT, API)#
+#2026 05 07 06:57:06.977#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-9452#
+[PollStartAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:57:02.834243] App instance exited with guid 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 payload: {"instance"=>"41fcbfd2-c3e6-44d0-75fd-0892", "index"=>0, "cell_id"=>"c839c7b1-088e-41af-b9b7-66256aacd457", "reason"=>"CRASHED", "exit_description"=>"APP/PROC/WEB: Exited with status 254", "crash_count"=>2, "crash_timestamp"=>1778137022798532267, "version"=>"89e4fe2a-93c5-4351-ac51-3b6f5fa61b30"} (STDOUT, API)#
+#2026 05 07 06:57:06.977#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-9452#
+[PollStartAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:57:02.941776] Cell 684caff8-89cd-492b-be01-b3d0835f1763 creating container for instance 0b61f442-c477-4226-507f-9e07 (STDOUT, CELL)#
+#2026 05 07 06:57:06.977#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-9452#
+[PollStartAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:57:03.001461] Exit status 137 (STDOUT, PROXY)#
+#2026 05 07 06:57:06.977#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-9452#
+[PollStartAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:57:03.758017] Security group rules were updated (STDOUT, CELL)#
+#2026 05 07 06:57:06.977#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-9452#
+[PollStartAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:57:03.857586] Cell 684caff8-89cd-492b-be01-b3d0835f1763 successfully created container for instance 0b61f442-c477-4226-507f-9e07 (STDOUT, CELL)#
+#2026 05 07 06:57:06.977#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-9452#
+[PollStartAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:57:05.062469] Cell c839c7b1-088e-41af-b9b7-66256aacd457 successfully destroyed container for instance 41fcbfd2-c3e6-44d0-75fd-0892 (STDOUT, CELL)#
+#2026 05 07 06:57:06.977#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-9452#
+[PollStartAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:57:06.205085] Downloading droplet... (STDOUT, CELL)#
+#2026 05 07 06:57:17.162#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21519#
+[PollStartAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:57:07.667703] Downloaded droplet (STDOUT, CELL)#
+#2026 05 07 06:57:17.162#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21519#
+[PollStartAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:57:07.667856] Starting health monitoring of container (STDOUT, CELL)#
+#2026 05 07 06:57:17.162#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21519#
+[PollStartAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:57:07.821579] Invoking pre-start scripts. (STDOUT, APP/PROC/WEB)#
+#2026 05 07 06:57:17.162#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21519#
+[PollStartAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:57:08.045506] Invoking start command. (STDOUT, APP/PROC/WEB)#
+#2026 05 07 06:57:17.162#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21519#
+[PollStartAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:57:08.480876] npm error code ENOENT (STDERR, APP/PROC/WEB)#
+#2026 05 07 06:57:17.162#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21519#
+[PollStartAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:57:08.481142] npm error syscall open (STDERR, APP/PROC/WEB)#
+#2026 05 07 06:57:17.162#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21519#
+[PollStartAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:57:08.481256] npm error path /home/vcap/app/package.json (STDERR, APP/PROC/WEB)#
+#2026 05 07 06:57:17.162#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21519#
+[PollStartAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:57:08.481425] npm error errno -2 (STDERR, APP/PROC/WEB)#
+#2026 05 07 06:57:17.162#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21519#
+[PollStartAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:57:08.481561] npm error enoent Could not read package.json: Error: ENOENT: no such file or directory, open '/home/vcap/app/package.json' (STDERR, APP/PROC/WEB)#
+#2026 05 07 06:57:17.162#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21519#
+[PollStartAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:57:08.481641] npm error enoent This is related to npm not being able to find a file. (STDERR, APP/PROC/WEB)#
+#2026 05 07 06:57:17.162#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21519#
+[PollStartAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:57:08.481651] npm error enoent (STDERR, APP/PROC/WEB)#
+#2026 05 07 06:57:17.162#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21519#
+[PollStartAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:57:08.482943] npm error A complete log of this run can be found in: /home/vcap/app/.npm/_logs/2026-05-07T06_57_08_140Z-debug-0.log (STDERR, APP/PROC/WEB)#
+#2026 05 07 06:57:17.162#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21519#
+[PollStartAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:57:08.552084] Exit status 254 (STDOUT, APP/PROC/WEB)#
+#2026 05 07 06:57:17.162#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21519#
+[PollStartAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:57:15.404795] Cell 684caff8-89cd-492b-be01-b3d0835f1763 stopping instance 0b61f442-c477-4226-507f-9e07 (STDOUT, CELL)#
+#2026 05 07 06:57:17.162#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21519#
+[PollStartAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:57:15.404861] Cell 684caff8-89cd-492b-be01-b3d0835f1763 destroying container for instance 0b61f442-c477-4226-507f-9e07 (STDOUT, CELL)#
+#2026 05 07 06:57:17.162#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21519#
+[PollStartAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:57:15.423664] Process has crashed with type: "web" (STDOUT, API)#
+#2026 05 07 06:57:17.162#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21519#
+[PollStartAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:57:15.436071] App instance exited with guid 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 payload: {"instance"=>"0b61f442-c477-4226-507f-9e07", "index"=>0, "cell_id"=>"684caff8-89cd-492b-be01-b3d0835f1763", "reason"=>"CRASHED", "exit_description"=>"APP/PROC/WEB: Exited with status 254", "crash_count"=>3, "crash_timestamp"=>1778137035400965726, "version"=>"89e4fe2a-93c5-4351-ac51-3b6f5fa61b30"} (STDOUT, API)#
+#2026 05 07 06:57:17.162#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21519#
+[PollStartAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:57:15.587531] Exit status 137 (STDOUT, PROXY)#
+#2026 05 07 06:57:27.128#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21520#
+[PollStartAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:57:07.667703] Downloaded droplet (STDOUT, CELL)#
+#2026 05 07 06:57:27.128#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21520#
+[PollStartAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:57:07.667856] Starting health monitoring of container (STDOUT, CELL)#
+#2026 05 07 06:57:27.128#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21520#
+[PollStartAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:57:07.821579] Invoking pre-start scripts. (STDOUT, APP/PROC/WEB)#
+#2026 05 07 06:57:27.128#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21520#
+[PollStartAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:57:08.045506] Invoking start command. (STDOUT, APP/PROC/WEB)#
+#2026 05 07 06:57:27.128#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21520#
+[PollStartAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:57:08.480876] npm error code ENOENT (STDERR, APP/PROC/WEB)#
+#2026 05 07 06:57:27.128#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21520#
+[PollStartAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:57:08.481142] npm error syscall open (STDERR, APP/PROC/WEB)#
+#2026 05 07 06:57:27.128#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21520#
+[PollStartAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:57:08.481256] npm error path /home/vcap/app/package.json (STDERR, APP/PROC/WEB)#
+#2026 05 07 06:57:27.128#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21520#
+[PollStartAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:57:08.481425] npm error errno -2 (STDERR, APP/PROC/WEB)#
+#2026 05 07 06:57:27.128#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21520#
+[PollStartAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:57:08.481561] npm error enoent Could not read package.json: Error: ENOENT: no such file or directory, open '/home/vcap/app/package.json' (STDERR, APP/PROC/WEB)#
+#2026 05 07 06:57:27.128#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21520#
+[PollStartAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:57:08.481641] npm error enoent This is related to npm not being able to find a file. (STDERR, APP/PROC/WEB)#
+#2026 05 07 06:57:27.128#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21520#
+[PollStartAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:57:08.481651] npm error enoent (STDERR, APP/PROC/WEB)#
+#2026 05 07 06:57:27.128#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21520#
+[PollStartAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:57:08.482943] npm error A complete log of this run can be found in: /home/vcap/app/.npm/_logs/2026-05-07T06_57_08_140Z-debug-0.log (STDERR, APP/PROC/WEB)#
+#2026 05 07 06:57:27.128#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21520#
+[PollStartAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:57:08.552084] Exit status 254 (STDOUT, APP/PROC/WEB)#
+#2026 05 07 06:57:27.128#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21520#
+[PollStartAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:57:15.404795] Cell 684caff8-89cd-492b-be01-b3d0835f1763 stopping instance 0b61f442-c477-4226-507f-9e07 (STDOUT, CELL)#
+#2026 05 07 06:57:27.128#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21520#
+[PollStartAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:57:15.404861] Cell 684caff8-89cd-492b-be01-b3d0835f1763 destroying container for instance 0b61f442-c477-4226-507f-9e07 (STDOUT, CELL)#
+#2026 05 07 06:57:27.128#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21520#
+[PollStartAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:57:15.423664] Process has crashed with type: "web" (STDOUT, API)#
+#2026 05 07 06:57:27.128#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21520#
+[PollStartAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:57:15.436071] App instance exited with guid 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 payload: {"instance"=>"0b61f442-c477-4226-507f-9e07", "index"=>0, "cell_id"=>"684caff8-89cd-492b-be01-b3d0835f1763", "reason"=>"CRASHED", "exit_description"=>"APP/PROC/WEB: Exited with status 254", "crash_count"=>3, "crash_timestamp"=>1778137035400965726, "version"=>"89e4fe2a-93c5-4351-ac51-3b6f5fa61b30"} (STDOUT, API)#
+#2026 05 07 06:57:27.128#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21520#
+[PollStartAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:57:15.587531] Exit status 137 (STDOUT, PROXY)#
+#2026 05 07 06:57:27.128#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21520#
+[PollStartAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:57:17.736257] Cell 684caff8-89cd-492b-be01-b3d0835f1763 successfully destroyed container for instance 0b61f442-c477-4226-507f-9e07 (STDOUT, CELL)#
+#2026 05 07 06:57:27.128#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21520#
+[PollStartAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:57:19.499476] Stopping app with guid 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 (STDOUT, API)#
+#2026 05 07 06:57:27.128#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21520#
+[PollStartAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:57:19.657550] Starting app with guid 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 (STDOUT, API)#
+#2026 05 07 06:57:27.128#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21520#
+[PollStartAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:57:19.861679] Cell d1cc041a-d5a1-41d6-b9f6-6cda736ce3f0 creating container for instance 02842707-c1a3-480f-6286-d634 (STDOUT, CELL)#
+#2026 05 07 06:57:27.128#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21520#
+[PollStartAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:57:20.645251] Security group rules were updated (STDOUT, CELL)#
+#2026 05 07 06:57:27.128#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21520#
+[PollStartAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:57:21.033530] Cell d1cc041a-d5a1-41d6-b9f6-6cda736ce3f0 successfully created container for instance 02842707-c1a3-480f-6286-d634 (STDOUT, CELL)#
+#2026 05 07 06:57:27.128#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21520#
+[PollStartAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:57:22.572726] Downloading droplet... (STDOUT, CELL)#
+#2026 05 07 06:57:27.128#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21520#
+[PollStartAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:57:26.210160] Downloaded droplet (57M) (STDOUT, CELL)#
+#2026 05 07 06:57:27.128#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21520#
+[PollStartAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:57:26.210312] Starting health monitoring of container (STDOUT, CELL)#
+#2026 05 07 06:57:27.128#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21520#
+[PollStartAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:57:26.326014] Invoking pre-start scripts. (STDOUT, APP/PROC/WEB)#
+#2026 05 07 06:57:27.128#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21520#
+[PollStartAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:57:26.550191] Invoking start command. (STDOUT, APP/PROC/WEB)#
+#2026 05 07 06:57:37.303#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21531#
+[PollStartAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:57:27.048437] npm error code ENOENT (STDERR, APP/PROC/WEB)#
+#2026 05 07 06:57:37.303#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21531#
+[PollStartAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:57:27.048607] npm error syscall open (STDERR, APP/PROC/WEB)#
+#2026 05 07 06:57:37.303#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21531#
+[PollStartAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:57:27.048848] npm error path /home/vcap/app/package.json (STDERR, APP/PROC/WEB)#
+#2026 05 07 06:57:37.303#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21531#
+[PollStartAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:57:27.049025] npm error errno -2 (STDERR, APP/PROC/WEB)#
+#2026 05 07 06:57:37.303#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21531#
+[PollStartAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:57:27.049076] npm error enoent Could not read package.json: Error: ENOENT: no such file or directory, open '/home/vcap/app/package.json' (STDERR, APP/PROC/WEB)#
+#2026 05 07 06:57:37.303#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21531#
+[PollStartAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:57:27.049166] npm error enoent This is related to npm not being able to find a file. (STDERR, APP/PROC/WEB)#
+#2026 05 07 06:57:37.303#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21531#
+[PollStartAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:57:27.049176] npm error enoent (STDERR, APP/PROC/WEB)#
+#2026 05 07 06:57:37.303#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21531#
+[PollStartAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:57:27.050311] npm error A complete log of this run can be found in: /home/vcap/app/.npm/_logs/2026-05-07T06_57_26_653Z-debug-0.log (STDERR, APP/PROC/WEB)#
+#2026 05 07 06:57:37.303#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21531#
+[PollStartAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:57:27.122906] Exit status 254 (STDOUT, APP/PROC/WEB)#
+#2026 05 07 06:57:37.303#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21531#
+[PollStartAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:57:33.410408] Cell d1cc041a-d5a1-41d6-b9f6-6cda736ce3f0 stopping instance 02842707-c1a3-480f-6286-d634 (STDOUT, CELL)#
+#2026 05 07 06:57:37.303#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21531#
+[PollStartAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:57:33.410456] Cell d1cc041a-d5a1-41d6-b9f6-6cda736ce3f0 destroying container for instance 02842707-c1a3-480f-6286-d634 (STDOUT, CELL)#
+#2026 05 07 06:57:37.303#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21531#
+[PollStartAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:57:33.414876] Process has crashed with type: "web" (STDOUT, API)#
+#2026 05 07 06:57:37.303#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21531#
+[PollStartAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:57:33.428744] App instance exited with guid 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 payload: {"instance"=>"02842707-c1a3-480f-6286-d634", "index"=>0, "cell_id"=>"d1cc041a-d5a1-41d6-b9f6-6cda736ce3f0", "reason"=>"CRASHED", "exit_description"=>"APP/PROC/WEB: Exited with status 254", "crash_count"=>1, "crash_timestamp"=>1778137053388360516, "version"=>"a1570c1d-efac-43b2-b7ca-3fffcfb47392"} (STDOUT, API)#
+#2026 05 07 06:57:37.303#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21531#
+[PollStartAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:57:33.532903] Cell c839c7b1-088e-41af-b9b7-66256aacd457 creating container for instance c0990354-cbf7-4820-563f-632f (STDOUT, CELL)#
+#2026 05 07 06:57:37.303#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21531#
+[PollStartAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:57:33.979784] Exit status 137 (STDOUT, PROXY)#
+#2026 05 07 06:57:37.303#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21531#
+[PollStartAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:57:35.069618] Security group rules were updated (STDOUT, CELL)#
+#2026 05 07 06:57:37.303#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21531#
+[PollStartAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:57:35.439645] Cell c839c7b1-088e-41af-b9b7-66256aacd457 successfully created container for instance c0990354-cbf7-4820-563f-632f (STDOUT, CELL)#
+#2026 05 07 06:57:37.303#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21531#
+[PollStartAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:57:35.642842] Cell d1cc041a-d5a1-41d6-b9f6-6cda736ce3f0 successfully destroyed container for instance 02842707-c1a3-480f-6286-d634 (STDOUT, CELL)#
+#2026 05 07 06:57:37.303#Z#DEBUG#b3182852-49e1-11f1-a19e-eeee0a9451eb.CustomerHistory-srv#flowable-async-job-executor-thread-21531#
+[PollStartAppStatusExecution] 6d5b766f-6cc5-4e33-81c9-8a71c91abc59 [2026-05-07T06:57:35.804082] Downloading droplet... (STDOUT, CELL)#
